@@ -2,6 +2,18 @@
   "name": "frontend",
   "private": true,
   "version": "0.0.0",
+  "description": "QuickZip is a fast and user-friendly web app that lets you select multiple files, compress them into a zip, and download instantly. Optimized for speed, simplicity, and mobile-friendly usage.",
+  "keywords": [
+    "zip files online",
+    "file compressor",
+    "download zip",
+    "online file bundler",
+    "quick zip",
+    "instant zip download",
+    "file archiver web app",
+    "React file zipping",
+    "compress files in browser"
+  ],
   "type": "module",
   "scripts": {
     "dev": "vite",
